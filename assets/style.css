@@ -1,0 +1,135 @@
+/* maw-studio — shared styles for landing + marketplace pages.
+   Kept intentionally small: no framework, no build step, no deps. */
+
+:root {
+  --fg: #2a2a2a;
+  --mute: #777;
+  --accent: #b85c00;
+  --accent-hover: #8a4500;
+  --bg: #fafafa;
+  --code: #f0ede8;
+  --card-bg: #ffffff;
+  --card-border: #e5e5e5;
+  --status-bg: #fff3d6;
+  --status-fg: #8a6400;
+  --max-width: 720px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, sans-serif;
+  color: var(--fg);
+  background: var(--bg);
+  margin: 0;
+}
+
+main {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 3rem 1.25rem;
+}
+
+header { margin-bottom: 3rem; }
+
+h1 {
+  font-size: 2.5rem;
+  margin: 0 0 .5rem;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 1.3rem;
+  margin: 2rem 0 .75rem;
+  font-weight: 600;
+}
+
+h3 {
+  font-size: 1.05rem;
+  margin: 1.25rem 0 .5rem;
+  font-weight: 600;
+}
+
+.tag {
+  color: var(--mute);
+  font-size: 1.1rem;
+  margin: 0 0 1.5rem;
+}
+
+.status {
+  display: inline-block;
+  padding: .2rem .6rem;
+  border-radius: 4px;
+  background: var(--status-bg);
+  color: var(--status-fg);
+  font-size: .85rem;
+}
+
+pre {
+  background: var(--code);
+  padding: .85rem 1rem;
+  border-radius: 6px;
+  overflow-x: auto;
+  font-size: .95rem;
+}
+
+code {
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--accent-hover);
+  text-decoration: underline;
+}
+
+ul { padding-left: 1.25rem; }
+li { margin: .3rem 0; }
+
+/* Plugin cards — used on landing (featured) and /plugins/ (full list). */
+.plugin-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  margin: 1rem 0;
+}
+
+.plugin-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 6px;
+  padding: 1rem;
+}
+
+.plugin-card h3 { margin-top: 0; }
+
+.plugin-card .meta {
+  color: var(--mute);
+  font-size: .85rem;
+  margin: .25rem 0 .75rem;
+}
+
+.plugin-card pre {
+  font-size: .8rem;
+  padding: .5rem .75rem;
+  margin: .5rem 0 0;
+}
+
+.registry-placeholder {
+  color: var(--mute);
+  font-style: italic;
+  font-size: .9rem;
+  margin: .5rem 0;
+}
+
+footer {
+  margin-top: 4rem;
+  color: var(--mute);
+  font-size: .85rem;
+  border-top: 1px solid var(--card-border);
+  padding-top: 1rem;
+}

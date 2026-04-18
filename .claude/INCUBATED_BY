@@ -1,0 +1,6 @@
+oracle: mawjs-oracle
+oracle-repo: github.com:Soul-Brews-Studio/mawjs-oracle.git
+date: 2026-04-18
+mode: default
+source: https://github.com/Soul-Brews-Studio/maw-studio
+purpose: maw.soulbrews.studio — landing + plugin marketplace (incubated from mawjs, issue #515)

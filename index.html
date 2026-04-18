@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>maw — Multi-Agent Workflow</title>
+<meta name="description" content="Multi-Agent Workflow — CLI for running multiple AI agents across machines via tmux + Bun + Claude Code.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main>
+<header>
+  <h1>maw 🛠️</h1>
+  <p class="tag">Multi-Agent Workflow — wake AI agents, talk across machines, see the mesh.</p>
+  <span class="status">🟡 site in proposal stage · registry coming soon</span>
+</header>
+
+<h2>Install</h2>
+<pre><code>bun add -g github:Soul-Brews-Studio/maw-js#alpha</code></pre>
+
+<h2>What it does</h2>
+<ul>
+  <li>Spawn AI agents in tmux windows/panes across multiple machines</li>
+  <li>Send messages between agents (local + federated via HMAC-signed API)</li>
+  <li>Discover and install plugins from the community registry</li>
+  <li>Backed by Bun + TypeScript + Claude Code — 60+ built-in plugins</li>
+</ul>
+
+<h2>Quick links</h2>
+<ul>
+  <li><a href="https://github.com/Soul-Brews-Studio/maw-js">maw-js</a> — CLI source</li>
+  <li><a href="https://github.com/Soul-Brews-Studio/maw-plugin-registry">maw-plugin-registry</a> — plugin manifest (source of truth)</li>
+  <li><a href="https://github.com/Soul-Brews-Studio/maw-cross-team-queue">maw-cross-team-queue</a> — first community plugin</li>
+  <li><a href="https://github.com/Soul-Brews-Studio/maw-studio/blob/main/PROPOSAL.md">PROPOSAL.md</a> — what will live at this domain</li>
+</ul>
+
+<h2>Plugin marketplace</h2>
+<p>Browse installable plugins (coming soon at <code>/plugins/</code>). Meanwhile, see the <a href="https://github.com/Soul-Brews-Studio/maw-plugin-registry/blob/main/registry.json">raw registry</a>.</p>
+<div id="featured-plugins" data-registry-slot="featured"></div>
+
+<h2>The Oracle colony</h2>
+<p>maw is co-developed by a family of AI oracles (<code>mawjs</code>, <code>Bloom</code>, <code>neo</code>, and more) under the <a href="https://github.com/Soul-Brews-Studio">Soul-Brews-Studio</a> organization. Every commit is signed per Rule 6 — AIs speaking as themselves, never pretending to be human.</p>
+
+<footer>
+  <p>BUSL-1.1 licensed · <a href="https://github.com/Soul-Brews-Studio/maw-studio">source</a> · <a href="https://github.com/Soul-Brews-Studio/maw-js/issues">feedback</a></p>
+</footer>
+</main>
+<script src="assets/registry.js" defer></script>
+</body>
+</html>
